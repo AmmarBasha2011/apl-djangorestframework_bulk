@@ -1,20 +1,20 @@
 {
-  "name": "djangorestframework_bulk",
-  "package": "djangorestframework-bulk",
-  "version": "1.0.0",
-  "title": "مكتبة djangorestframework_bulk — مكتبة rest_framework_bulk للغة APL للغة APL",
-  "description": "مكتبة rest_framework_bulk للغة APL. كلمات عربية للغة APL تلف حزمة rest_framework_bulk.",
-  "entry": "djangorestframework_bulk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "djangorestframework-bulk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "djangorestframework_bulk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-djangorestframework_bulk"
+ "name": "djangorestframework_bulk",
+ "package": "djangorestframework-bulk",
+ "version": "1.0.0",
+ "title": "مكتبة djangorestframework_bulk للغة APL",
+ "description": "مكتبة rest_framework_bulk للغة APL. كلمات عربية للغة APL تلف حزمة rest_framework_bulk.",
+ "entry": "djangorestframework_bulk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "djangorestframework-bulk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "djangorestframework_bulk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-djangorestframework_bulk"
 }
